@@ -1,8 +1,17 @@
 # Requisitos Funcionais
 Descrevem funcionalidades do sistema.
 
-## RF01 - Realizar Soma
-Realiza a soma de dois números inteiros informados pelo usuário, exibindo o seu resultado. Consulte [aqui](https://github.com/tiagodocusse/ExemploAula1/wiki/Caso-Uso-Realizar-Soma) para mais detalhes.
+## RF01 - Adicionar Contato
+Realiza o cadastro do contato, levando como base seu nome, telefone, telefone celular e e-mail. Consulte [aqui](https://github.com/Gabr1elAlbuquerque/AgendaTelefonica/wiki/Caso-de-Uso-Adicionar-Contato) para mais detalhes.
+
+## RF02 - Exibir Contato
+Exibe todos os contatos cadastrados pelo usuário. Consulte [aqui](https://github.com/Gabr1elAlbuquerque/AgendaTelefonica/wiki/Caso-de-Uso-Exibir-Contato) para mais detalhes.
+
+## RF03 - Editar Contato
+Realiza a edição das informações do contato selecionado pelo usuário. Consulte [aqui](https://github.com/Gabr1elAlbuquerque/AgendaTelefonica/wiki/Caso-de-Uso-Editar-Contato) para mais detalhes.
+
+## RF04 - Excluir Contato
+Realiza a exclusão do contato selecionado pelo usuário. Consulte [aqui](https://github.com/Gabr1elAlbuquerque/AgendaTelefonica/wiki/Caso-de-Uso-Excluir-Contato) para mais detalhes.
 
 # Requisitos Não Funcionais
 Descrevem propriedades do sistema.
