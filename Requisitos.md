@@ -23,4 +23,4 @@ O sistema deve ser escrito na linguagem de programação C#, utilizando a versã
 O sistema deve ser executado em ambiente Microsoft Windows, a partir da versão 10, em equipamento com processador com ao menos dois núcleos, 1GHz de frequência, 512MB de memória RAM e 4.5GB de espaço livre em disco.
 
 ## RNF03 - Tempo de execução
-As funcionalidades do sistema devem ser executadas em no máximo 0,5 segundo
+As funcionalidades do sistema devem ser executadas em no máximo 0,5 segundo.
