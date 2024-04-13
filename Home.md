@@ -1,6 +1,6 @@
-Este programa é utilizado para armazenar os contatos do usuário Ele foi desenvolvido pelos discentes, Pedro Henrique Falcheti Alves e Gabriel Mendes Albuquerque, do curso superior de Tecnologia em Análise e Desenvolvimento de Sistemas do Instituto Federal de São Paulo, campus Barretos.
+Este programa é utilizado para armazenar os contatos do usuário, desenvolvido pelos discentes, Pedro Henrique Falcheti Alves e Gabriel Mendes Albuquerque, do curso superior de Tecnologia em Análise e Desenvolvimento de Sistemas do Instituto Federal de São Paulo, campus Barretos, na disciplina de Projeto e Desenvolvimento de Sistemas I.
 
-Utilizamos como objetivo entregar uma agenda telefônica simples ao usuário para que o mesmo possa armazenar e consultar as informações de seus contatos como: Nome, telefone fixo, telefone celular  e e-mail.
+Utilizamos como objetivo entregar uma agenda telefônica simples ao usuário para que o mesmo possa armazenar e consultar as informações de seus contatos como: nome, telefone fixo, telefone celular e e-mail.
 
 Como exemplo e inspiração, utilizamos a agenda telefônica disponível em todos os aparelhos Samsung.
 
