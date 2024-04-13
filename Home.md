@@ -2,7 +2,7 @@ Este programa é utilizado para armazenar os contatos do usuário, desenvolvido 
 
 Utilizamos como objetivo entregar uma agenda telefônica simples ao usuário para que o mesmo possa armazenar e consultar as informações de seus contatos como: nome, telefone fixo, telefone celular e e-mail.
 
-Como exemplo e inspiração, utilizamos a agenda telefônica disponível em todos os aparelhos Samsung.
+Como exemplo e inspiração, utilizamos a agenda telefônica disponível em todos os dispositivos celulares Samsung.
 
 Para visualizar a documentação, consulte:
 
