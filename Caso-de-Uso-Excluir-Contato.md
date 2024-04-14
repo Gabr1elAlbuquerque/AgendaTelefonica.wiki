@@ -1,4 +1,4 @@
-Este caso de uso ocorre quando o usuário deseja realizar uma soma.
+Este caso de uso ocorre quando o usuário excluir um contato.
 
 Para maiores informações sobre o requisito, consulte o [RF04](https://github.com/Gabr1elAlbuquerque/AgendaTelefonica/wiki/RF04).
 
@@ -6,7 +6,7 @@ Para maiores informações sobre o requisito, consulte o [RF04](https://github.c
 Usuário
 
 ## Pré-condição
-O sistema deve ter sido iniciado e nenhuma informação deve ter sido entrada.
+O usuário deve ter adicionado um contato, realizado o duplo clique no contato selecionado, apertado no botão `Editar Contato` e apertar o botão `Excluir Contato`.
 
 ## Pós-condição
-O sistema realiza a operação de acordo com os dados de entrada e é encerrado.
+O sistema salva a exclusão do contato e realiza a alteração no arquivo `contatos.json`.
