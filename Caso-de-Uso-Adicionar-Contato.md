@@ -1,4 +1,4 @@
-Este caso de uso ocorre quando o usuário deseja armazenar um contato a sua lista.
+Este caso de uso ocorre quando o usuário deseja armazenar um contato a sua agenda.
 
 Para maiores informações sobre o requisito, consulte o [RF01](https://github.com/Gabr1elAlbuquerque/AgendaTelefonica/wiki/RF01).
 
