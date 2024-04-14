@@ -1,4 +1,4 @@
-Este caso de uso ocorre quando o usuário deseja realizar uma soma.
+Este caso de uso ocorre quando o usuário deseja visualizar as informações do contato adicionado.
 
 Para maiores informações sobre o requisito, consulte o [RF02](https://github.com/Gabr1elAlbuquerque/AgendaTelefonica/wiki/RF02).
 
@@ -6,7 +6,6 @@ Para maiores informações sobre o requisito, consulte o [RF02](https://github.c
 Usuário
 
 ## Pré-condição
-O sistema deve ter sido iniciado e nenhuma informação deve ter sido entrada.
-
+O usuário deve ter cadastrado um contato e realizado dois cliques com o mouse no contado desejado.
 ## Pós-condição
-O sistema realiza a operação de acordo com os dados de entrada e é encerrado.
+O sistema retorna uma tela com as informações do contato.
