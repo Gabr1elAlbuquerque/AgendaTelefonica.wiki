@@ -1,4 +1,4 @@
-Este caso de uso ocorre quando o usuário deseja realizar uma soma.
+Este caso de uso ocorre quando o usuário deseja alterar as informações de um contato.
 
 Para maiores informações sobre o requisito, consulte o [RF03](https://github.com/Gabr1elAlbuquerque/AgendaTelefonica/wiki/RF03).
 
@@ -6,7 +6,7 @@ Para maiores informações sobre o requisito, consulte o [RF03](https://github.c
 Usuário
 
 ## Pré-condição
-O sistema deve ter sido iniciado e nenhuma informação deve ter sido entrada.
+O usuário deve ter adicionado um contato, realizado o duplo clique no contato desejado e apertar o botão `Editar Contato`.
 
 ## Pós-condição
-O sistema realiza a operação de acordo com os dados de entrada e é encerrado.
+O sistema realiza o salvamento das informações adicionadas ou alteradas no arquvio `contatos.json`.
