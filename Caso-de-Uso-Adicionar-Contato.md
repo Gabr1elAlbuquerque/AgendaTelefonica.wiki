@@ -6,7 +6,7 @@ Para maiores informações sobre o requisito, consulte o [RF01](https://github.c
 Usuário
 
 ## Pré-condição
-O sistema deve ter sido iniciado e o usuário apertado no botão **_Adicionar Contato_**.
+O sistema deve ter sido iniciado e o usuário apertado no botão **`Adicionar Contato`**.
 
 ## Pós-condição
-O sistema realiza a armazenagem dos dados informados pelo usuário no arquivo **_contatos.json_**.
+O sistema realiza a armazenagem dos dados informados pelo usuário no arquivo **`contatos.json`**.
