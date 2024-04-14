@@ -5,7 +5,7 @@ Descrevem funcionalidades do sistema.
 Realiza o cadastro do contato, levando como base seu nome, telefone, telefone celular e e-mail. Consulte [aqui](https://github.com/Gabr1elAlbuquerque/AgendaTelefonica/wiki/Caso-de-Uso-Adicionar-Contato) para mais detalhes.
 
 ## RF02 - Exibir Contato
-Exibe todos os contatos cadastrados pelo usuário. Consulte [aqui](https://github.com/Gabr1elAlbuquerque/AgendaTelefonica/wiki/Caso-de-Uso-Exibir-Contato) para mais detalhes.
+Exibe os contatos cadastrados pelo usuário. Consulte [aqui](https://github.com/Gabr1elAlbuquerque/AgendaTelefonica/wiki/Caso-de-Uso-Exibir-Contato) para mais detalhes.
 
 ## RF03 - Editar Contato
 Realiza a edição das informações do contato selecionado pelo usuário. Consulte [aqui](https://github.com/Gabr1elAlbuquerque/AgendaTelefonica/wiki/Caso-de-Uso-Editar-Contato) para mais detalhes.
