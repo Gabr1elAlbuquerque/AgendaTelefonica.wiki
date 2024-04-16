@@ -1,1 +1,1 @@
-Diagrama de classe
+A imagem a seguir apresenta o diagrama de classes do sistema desenvolvido.
