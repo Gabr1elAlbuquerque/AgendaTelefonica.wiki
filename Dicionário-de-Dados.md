@@ -6,8 +6,8 @@ Cada índice da lista possuem os seguintes campos separados por linha:
 
 | Nome | Tipo | Restrições | Descrição |
 | ----------- | ----------- | ----------- |------------ |
-| Nome | Varchar(65)| Mínimo 1 caracter, máximo 65 caracteres | Nome do contato|
-| Email | Varchar(65)| Mínimo de 10 caracteres, deve conter 1 @ e 1 .com | Endereço de e-mail do contato| | 
+| Nome | Varchar(100)| Mínimo 1 caracter, máximo 100 caracteres | Nome do contato|
+| Email | Varchar(100)| Mínimo de 10 caracteres, máximo de 100 caracteres, deve conter 1 @ e 1 .com | Endereço de e-mail do contato| | 
 | Telefones | Varchar(15) | Deve conter obrigatóriamente 15 caracteres | Número de telefone fixo do contato
 | Celulares| Varchar(16)| Deve conter obrigatóriamente 16 caracteres | Número de telefone celular do contato| 
 
