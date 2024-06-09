@@ -8,14 +8,14 @@ Agrupa as classes de todo o projeto.
 
 ## Classes
 
-### Program
+## Program
 Classe responsável pela inicialização do sistema.
 
 ### Métodos
 static void Main()
 Ponto de entrada do sistema 
 
-### Inicio
+## Inicio
 ### Atributos
 List \<Contatos> ListaDeContatos
 
@@ -23,7 +23,9 @@ List \<Contatos> ListaDeContatos
 public Inicio()
 Método construtor
 
-private void CarrecarContatosDoJson()
+private void CarregarContatosDoJson()
+Responsável por realizar a leitura inicial do arquivo json
+
 
 
 
