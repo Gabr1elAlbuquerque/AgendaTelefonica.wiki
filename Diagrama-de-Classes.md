@@ -12,7 +12,8 @@ Agrupa as classes de todo o projeto.
 Classe responsável pela inicialização do sistema.
 
 ### Métodos
-static void Main()
+**static void Main()**
+
 Ponto de entrada do sistema 
 
 ## Inicio
@@ -20,11 +21,26 @@ Ponto de entrada do sistema
 List \<Contatos> ListaDeContatos
 
 ### Métodos
-public Inicio()
+**public Inicio()**
+
 Método construtor
 
-private void CarregarContatosDoJson()
-Responsável por realizar a leitura inicial do arquivo json
+**private void CarregarContatosDoJson()**
+
+Responsável por realizar a abertura do arquivo json.
+
+**private void CarregaLista()**
+
+Responsável por realizar a leitura e organização dos contatos salvos.
+
+**public void AtualizarContatos()**
+
+Responsável por limpar a lista inicialmente e executar os métodos mencionados acima.
+
+
+
+
+
 
 
 
