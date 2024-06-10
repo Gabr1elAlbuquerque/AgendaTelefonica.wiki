@@ -37,9 +37,42 @@ Responsável por realizar a leitura e organização dos contatos salvos.
 
 Responsável por limpar a lista inicialmente e executar os métodos mencionados acima.
 
+## Contato
+### Atributos
 
+public string Nome;
 
+Referente ao nome do contato.
 
+public strig Email;
+
+Referente ao e-mail do contato.
+
+public List\<string> Telefones
+
+Referente ao telefone fixo do contato.
+
+public List\<string> Celulares
+
+Referente ao relefone celular do contato.
+
+### Métodos
+
+**public Contato();**
+
+Construtor Vazio
+
+**public Contato(string nome, string email, List\<string>telefones, List\<string>celulares);**
+
+Construtor completo
+
+**Entrada**
+* nome: string, referente ao nome do contato
+* email: string, referente ao e-mail do contato
+* telefones: lista, referente ao telefone fixo do contato
+* celulares: lista, referente ao telefone celular do contato
+
+## Cadastro
 
 
 
