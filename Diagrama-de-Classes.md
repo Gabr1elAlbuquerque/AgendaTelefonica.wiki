@@ -18,7 +18,7 @@ Ponto de entrada do sistema
 
 ## Inicio
 ### Atributos
-List \<Contatos> ListaDeContatos
+**List \<Contatos> ListaDeContatos**
 
 ### Métodos
 **public Inicio()**
@@ -40,19 +40,19 @@ Responsável por limpar a lista inicialmente e executar os métodos mencionados 
 ## Contato
 ### Atributos
 
-public string Nome;
+**public string Nome;**
 
 Referente ao nome do contato.
 
-public strig Email;
+**public strig Email;**
 
 Referente ao e-mail do contato.
 
-public List\<string> Telefones
+**public List\<string> Telefones**
 
 Referente ao telefone fixo do contato.
 
-public List\<string> Celulares
+**public List\<string> Celulares**
 
 Referente ao relefone celular do contato.
 
@@ -74,14 +74,27 @@ Construtor completo
 
 ## Cadastro
 ### Atributos
-private Inicio inicioAux;
+**private Inicio inicioAux;**
 
 Recebe um objeto da classe Inicio
 
 ### Metodos
 **public Cadastro(Inicio inicio);**
 
-Método construtor da classe Cadastro
+Método construtor da classe Cadastro.
+
+## MostrarContato
+
+### Atributos
+
+**private Contato contatoAux;**
+
+Recebe um objeto da classe Contato
+
+**private Inicio inicioAux;**
+
+Recebe um objeto da classe Inicio.
+
 
 
 
