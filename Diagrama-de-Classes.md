@@ -73,6 +73,15 @@ Construtor completo
 * celulares: lista, referente ao telefone celular do contato
 
 ## Cadastro
+### Atributos
+private Inicio inicioAux;
+
+Recebe um objeto da classe Inicio
+
+### Metodos
+**public Cadastro(Inicio inicio);**
+
+Método construtor da classe Cadastro
 
 
 
