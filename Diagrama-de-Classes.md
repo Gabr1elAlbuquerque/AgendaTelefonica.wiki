@@ -12,28 +12,28 @@ Agrupa as classes de todo o projeto.
 Classe responsável pela inicialização do sistema.
 
 ### Métodos
-**static void Main()**
+**static void Main();**
 
 Ponto de entrada do sistema 
 
 ## Inicio
 ### Atributos
-**List \<Contatos> ListaDeContatos**
+**List \<Contatos> ListaDeContatos;**
 
 ### Métodos
-**public Inicio()**
+**public Inicio();**
 
 Método construtor
 
-**private void CarregarContatosDoJson()**
+**private void CarregarContatosDoJson();**
 
 Responsável por realizar a abertura do arquivo json.
 
-**private void CarregaLista()**
+**private void CarregaLista();**
 
 Responsável por realizar a leitura e organização dos contatos salvos.
 
-**public void AtualizarContatos()**
+**public void AtualizarContatos();**
 
 Responsável por limpar a lista inicialmente e executar os métodos mencionados acima.
 
@@ -48,11 +48,11 @@ Referente ao nome do contato.
 
 Referente ao e-mail do contato.
 
-**public List\<string> Telefones**
+**public List\<string> Telefones;**
 
 Referente ao telefone fixo do contato.
 
-**public List\<string> Celulares**
+**public List\<string> Celulares;**
 
 Referente ao relefone celular do contato.
 
@@ -94,6 +94,33 @@ Recebe um objeto da classe Contato
 **private Inicio inicioAux;**
 
 Recebe um objeto da classe Inicio.
+
+### Métodos
+
+**public MostrarContato(Contato contato, Inicio inicio);**
+
+Método construtor
+
+**Entrada**
+
+* contato: Contato, referente a um objeto da contato
+* inicio: Inicio, referente um objeto da classe início
+
+**private void popularGrid();**
+
+Método responsável por popular os campos de texto na tela.
+
+**private bool ComparaAlteracoes();**
+Metodo responsável por realizar a comparação entre o que está na tela e o contato armazenado.
+
+**Retorno**
+
+* true ou false: bool
+
+
+## ArquivoJson
+
+
 
 
 
