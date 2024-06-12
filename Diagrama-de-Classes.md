@@ -119,6 +119,24 @@ Metodo responsável por realizar a comparação entre o que está na tela e o co
 
 
 ## ArquivoJson
+### Atributos
+
+**public string path**;
+
+Relativo ao caminho do arquivo JSON no diretório.
+
+### Métodos
+
+**public ArquivoJson(string path)**;
+
+Método construtor
+
+**public void SalvarDados(List\<T> lista, T dado)**;
+
+**public void ApagarDados(List\<T> lista, T dado)**;
+
+
+
 
 
 
