@@ -152,9 +152,40 @@ Metodo construtor
 
 **public void SalvarDados(List\<Contato> listaDeContatos, Contato novoContato)**;
 
-Metodo responsável por salvar o contato no arquivo Json
+Método responsável por salvar o contato no arquivo Json
+
+**Entrada**
+
+* listaDeContatos: List\<Contato>
+* novoContato: Contato
 
 **public void ApagarDados(List\<Contato> listaDeContatos, string nome)**;
+
+Método responsável por excluir o contato no arquivo Json
+
+**Entrada**
+
+* listaDeContatos: List\<Contato>
+* nome: string
+
+**public Contato PreparaContato(string nome, string email, DataGridView numerosCelular, DataGridView numerosTelefone );**
+
+Método responsável por pegar os dados da tela e transformar em um objeto contato.
+
+**Entrada**
+
+* nome: string
+* email: string
+* numerosCelular: DataGridView
+* numerosTelefone: DataGridView
+
+**Retorno**
+
+Retorna um objeto do tipo Contato
+
+
+## Validacao
+
 
 
 
