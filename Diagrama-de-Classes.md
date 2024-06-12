@@ -136,6 +136,31 @@ Método construtor
 **public void ApagarDados(List\<T> lista, T dado)**;
 
 
+## ContatosJson
+
+### Atributos
+
+**public Contato contato;**
+
+Referente a um objeto da classe contato.
+
+### Metodos
+
+**public ContatosJson(string path_);**
+
+Metodo construtor
+
+**public void SalvarDados(List\<Contato> listaDeContatos, Contato novoContato)**;
+
+Metodo responsável por salvar o contato no arquivo Json
+
+**public void ApagarDados(List\<Contato> listaDeContatos, string nome)**;
+
+
+
+
+
+
 
 
 
