@@ -189,7 +189,31 @@ Classe responsável por fazer as validações
 
 ### Métodos
 
+****public bool ValidaNome(string nome);****
 
+Método responsável por validar o nome do contato
+
+****Entrada****
+
+nome: string, referente ao nome do contato.
+
+****Retorno****
+
+bool
+
+****public bool VerificarNumeroCelular(DataGridView dataCelular);****
+
+Método responsável por validar o número de celular do contato.
+
+****Entrada****
+
+dataCelular: DataGridView
+
+****Retorno****
+
+bool
+
+public bool VerificarNumeroTelefone()
 
 
 
