@@ -195,7 +195,7 @@ Método responsável por validar o nome do contato
 
 ****Entrada****
 
-nome: string, referente ao nome do contato.
+* nome: string, referente ao nome do contato.
 
 ****Retorno****
 
@@ -207,13 +207,97 @@ Método responsável por validar o número de celular do contato.
 
 ****Entrada****
 
-dataCelular: DataGridView
+* dataCelular: DataGridView
 
 ****Retorno****
 
 bool
 
-public bool VerificarNumeroTelefone()
+**public bool VerificarNumeroTelefone(DataGridView dataTelefone);**
+
+Método responsável por realizar a validação do número de telefone fixo do contato.
+
+**Entrada**
+
+* dataTelefone: DataGridView
+
+**Retorno**
+
+* bool
+
+**public bool VerificarEmail(string email);**
+
+Método responsável por verificar o e-mail do contato.
+
+**Entrada**
+
+* email: string
+
+**Retorno**
+
+* bool
+
+**public bool NomeJaExistente(List\<Contato> contatos, string nome);**
+
+Método responsável por validar se o contato que o usuário está tentando acessar não já está salvo.
+
+Entrada 
+
+* contatos: List\<contato>
+* nome: string
+
+Retorno
+
+* bool
+
+**public Contato EmailJaExistente(List\<Contato> contatos, string email);**
+
+Método responsável por validar se o e-mail que está tentando ser adicionado já não foi adicionado anteriormente.
+
+**Entrada**
+
+* contatos: List\<Contato>
+* email: string
+
+**Retorno**
+
+* bool
+
+**public Contato TelefoneJaExistente(List\<Contato> contatos, string telefone);**
+
+Método responsável para validar se o Telefone fixo que está tentando ser adicionado já não está cadastrado.
+
+**Entrada**
+
+* contatos: List\<Contato>
+* telefone: string
+
+**public Contato CelularJaExistente(List\<Contato> contatos, string celular);**
+
+Método responsável para validar se o celular que está tentando ser adicionado não está cadastrado.
+
+Entrada
+
+* contatos: List\<Contato>
+* celular: string
+
+**Retorno**
+
+* bool
+
+public bool VerificaMascara(string texto, string padrao);
+
+**Entrada**
+
+* texto: string
+* padrao: string
+
+Retorno
+
+* bool
+
+
+
 
 
 
